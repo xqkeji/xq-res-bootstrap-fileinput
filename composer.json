@@ -46,6 +46,7 @@
         ]
     },
     "require": {
-        "xqkeji/composer":"^1.0"
+        "xqkeji/composer":"^1.0",
+		"xqkeji/xq-res-jquery":"^1.0"
     }
 }
